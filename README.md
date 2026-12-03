@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**8** solved · 8 problems · 0 labs · 0 math · 0 intuition
+**9** solved · 9 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-11-30 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-02 | [solution](problems/0107-implement-masked-self-attention) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-02 | [solution](problems/0053-implement-self-attention-mechanism) |
+| [Rotary Positional Embeddings (RoPE)](https://www.deep-ml.com/problems/381) | medium | 2026-12-03 | [solution](problems/0381-rotary-positional-embeddings-rope) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-02 | [solution](problems/0094-implement-multi-head-attention) |
 | [Positional Encoding Calculator](https://www.deep-ml.com/problems/85) | hard | 2026-12-03 | [solution](problems/0085-positional-encoding-calculator) |
 
