@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:12:20.779Z",
+  "generated_at": "2026-12-03T06:32:08.404Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-02T04:12:15.220Z",
       "language": "python",
       "lines": 67
+    },
+    "problem:85": {
+      "kind": "problem",
+      "id": "85",
+      "title": "Positional Encoding Calculator",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/85",
+      "path": "problems/0085-positional-encoding-calculator",
+      "first_solved_at": "2026-12-03T06:32:07.047Z",
+      "last_pushed_at": "2026-12-03T06:32:07.047Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
