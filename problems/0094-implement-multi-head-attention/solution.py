@@ -30,9 +30,7 @@ def self_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor) -> torch.T
         Attention output of shape (seq_len, d_k)
     """
     # Your code here
-    attention_score=F.softmax(Q@K.T/math.sqrt(Q.size()[-1]),dim=-1)
-    
-    return attention_score@V
+    return F.softmax(Q@K.T/math.sqrt(Q.shape[-1]),dim=-1)@V
 
 def multi_head_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, n_heads: int) -> torch.Tensor:
     """
@@ -46,21 +44,14 @@ def multi_head_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, n_he
         Attention output of shape (seq_len, d_model)
     """
     # Your code here
-    seq_len,d_model=Q.shape
-    assert d_model % n_heads == 0, "d_model must be divisible by n_heads"
-    dk = d_model //n_heads
-    Q=Q.reshape(seq_len,n_heads,dk).transpose(0,1)
-    K=K.reshape(seq_len,n_heads,dk).transpose(0,1)
-    V=V.reshape(seq_len,n_heads,dk).transpose(0,1)
-    
-    final_attention=torch.zeros((n_heads,seq_len,dk))
-    for i in range(n_heads):
-        q=Q[i]
-        k=K[i]
-        v=V[i]
-        final_attention[i]=self_attention(q,k,v)
-
-    return torch.reshape(final_attention.transpose(0,1),(seq_len,d_model))
-  
-    
+    d_model=Q.shape[-1]
+    if d
+    d_heads=int(d_model/n_heads)
+    Q_heads=Q.split(d_heads,dim=-1)
+    K_heads=K.split(d_heads,dim=-1)
+    V_heads=V.split(d_heads,dim=-1)
+    attention_list=[]
+    for i in range(len(Q_heads)):
+        attention_list.append(self_attention(Q_heads[i],K_heads[i],V_heads[i]))
+    return torch.cat(attention_list,dim=-1)
 
